@@ -15,9 +15,9 @@
 
 1. Clone into some Folder
 
-  ```sh
-  git clone https://github.com/Heholord/FalconStats
-  ```
+```sh
+git clone https://github.com/Heholord/FalconStats
+```
 
 2. Enter Folder
 
@@ -47,7 +47,7 @@ For interactive configuration run
 node init.js
 ```
 
-You can always view or edit your config in [scripts/config.json](config.json)
+You can always view or edit your config in [scripts/config.json](scripts/config.json)
 
 ## Testrun your motd
 
@@ -65,13 +65,13 @@ node start.js
 
 If you want to run them individually, have a look here:
 
-For nodejs files (*.js):
+For nodejs files (\*.js):
 
 ```bash
 node scripts/[script].js
 ```
 
-For shell scripts files (*.sh):
+For shell scripts files (\*.sh):
 
 ```bash
 bash scripts/[script].sh
@@ -100,7 +100,7 @@ If you send me a pull request I offer you to name your github repo next to the f
 # We are better together
 
 - First pull request by [TechnologyClassroom](https://github.com/TechnologyClassroom)
-- thank you [stevesbrain](https://github.com/stevesbrain) for checking our dependency list. This can be a pain in the a** sometimes
+- thank you [stevesbrain](https://github.com/stevesbrain) for checking our dependency list. This can be a pain in the a\*\* sometimes
 - Thank you [MrPowerMac](https://github.com/MrPowerMac) for suggesting this project a licence. Now we are truly open source.
 - [J-tt](https://github.com/J-tt) added a logo to our project 🎉
 - Thank you [DSigmund](https://github.com/DSigmund) for your startup script. It is very helpful!
