@@ -53,7 +53,7 @@ initConfig = function() {
     {
       name: 'mountpoints',
       type: 'input',
-      message: 'What are the mountpoints? Please seperate with \",\":',
+      message: 'What are the mountpoints? Please separate with \",\":',
       when: function(answer) {
         return answer.diskspace;
       },
@@ -68,7 +68,7 @@ initConfig = function() {
     {
       name: 'drives',
       type: 'input',
-      message: 'Where are these drives (usually it starts with \"/dev/<drive>\")? Please enter the full path and seperate with \",\":',
+      message: 'Where are these drives (usually it starts with \"/dev/<drive>\")? Please enter the full path and separate with \",\":',
       when: function(answer) {
         return answer.hddtemp;
       },
@@ -83,7 +83,7 @@ initConfig = function() {
     {
       name: 'services',
       type: 'input',
-      message: 'What services do you want to see? Please seperate with \",\":',
+      message: 'What services do you want to see? Please separate with \",\":',
       when: function(answer) {
         return answer.service;
       },
@@ -98,7 +98,7 @@ initConfig = function() {
     {
       name: 'domains',
       type: 'input',
-      message: 'What domains are those? Please seperate with \",\":',
+      message: 'What domains are those? Please separate with \",\":',
       when: function(answer) {
         return answer.ssl;
       },
